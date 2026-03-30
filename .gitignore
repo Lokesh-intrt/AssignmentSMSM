@@ -1,0 +1,3 @@
+*.class
+quarantine/
+*_log.txt

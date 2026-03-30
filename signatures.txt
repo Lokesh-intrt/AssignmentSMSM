@@ -1,0 +1,15 @@
+trojan
+virus
+worm
+rootkit
+spyware
+adware
+ransomware
+backdoor
+keylogger
+botnet
+exploit
+payload
+malicious
+infected
+harmful

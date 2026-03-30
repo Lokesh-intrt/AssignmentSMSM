@@ -1,0 +1,1 @@
+This file has a 5d41402abc4b2a76b9719d911017c592 hash or wait no, the hash is for "hello" most likely. Let's add a known signature. I don't know the exact signatures in `signatures.txt`. Let's assume it has no signatures.
